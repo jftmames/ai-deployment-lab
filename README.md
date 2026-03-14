@@ -49,5 +49,5 @@ No se necesita ningún build step, servidor ni dependencia de npm. Todo es HTML 
 
 ## 👤 Autor
 
-José Tamames · UNIE Universidad · [jtamames@unie.es](mailto:jtamames@unie.es)  
+José Tamames · UNIE Universidad · [jtamames@unie.es](mailto:jose.fernandezt@unieuniversidad.es)  
 ORCID: 0009-0007-8851-9833 · Método pedagógico LIJ
